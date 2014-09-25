@@ -6,6 +6,11 @@ Icon -http://fontawesome.io/icon/database/
 ## Flip Feature
 90 degrees counterclockwise turn that can be persistent for a particular user. 
 
+##Full View Feature
+expand to full view for pages, removing nav and footer.
+
+##print & pdf Feature
+what the page is it should be printable, I should be able to take the html directly to pdf.
 
 ## How & Why
 I want to display partially as a "ring chart" similiar to [this](http://bl.ocks.org/kerryrodden/7090426). Like files on a hard-drive, data is just a series of bytes on the machine so visual users can get the same representation without needing to complete understand the technical background of things. So it's like an "educational visualization" but intuitive enough for know what's going on. You can make the piece of the ring clickable and zoom in on that part of the circle which pulls up the data in a more **table** representation. Which you can control.
